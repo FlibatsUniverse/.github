@@ -63,11 +63,21 @@ Check the repository’s own README or docs for precise commands.
 
 ## Styleguides
 
-### Git Commit Messages
-- Use present tense (“Add feature” not “Added feature”).
-- Use imperative mood (“Fix bug” not “Fixes bug”).
-- First line ≤ 72 characters.
-- Reference related issues or PRs after the first line.
+### Commit Messages
+- Use past tense in the summary line
+- Begin the summary with a capitalized verb
+- Do not include punctuation at the end of the summary
+- Keep the summary line at 72 characters or fewer
+- Reference related issues or PRs in the description if applicable
+- (Optional) Add a description with bullet points below the summary for context
+
+**Example:**
+```
+Added confessions module
+- Added the /confess command and response logic
+- Updated moderation permissions
+- Refactored DM handling
+```
 
 ### TypeScript
 - Use TypeScript for all code unless specified otherwise.
