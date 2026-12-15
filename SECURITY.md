@@ -1,16 +1,29 @@
-# Security Policy
-Information on the Flibat's Universe security policies and guidelines can be found on our website:
+# Security
 
-<https://www.flibat.com/legal/security>
+Do not post vulnerabilities, credentials or exploit details in public issues, pull requests or discussions.
 
-## Reporting Security Vulnerabilities
-Potential security vulnerabilities can be reported directly us at `security@flibat.com`. Our team communicates privately and works in secured, isolated repositories for tracking, testing, and resolving security-related issues.
+## Reporting a vulnerability
 
-## Responsible Disclosure
-Our team takes security seriously, which is why we encourage security researchers to report any vulnerabilities they discover in our systems. In return, we commit to acknowledging their contributions and, where appropriate, providing rewards through our bug bounty program.
+Report it privately. Use GitHub private vulnerability reporting from the Security tab of the affected repository, or message ItzFlibat privately on the [Discord server](https://www.flibat.com/discord). Include the project and version, the steps to reproduce the problem and what someone could do with it.
 
-## Ethical Hacking
-We support ethical hacking and encourage security researchers to test our systems for vulnerabilities. However, we ask that you do so in a manner that does not disrupt our services or compromise user data. Please notify us before conducting any tests.
+We read every report, reply as soon as we can and keep you updated until it is fixed. Please give us reasonable time to fix a problem before you share it publicly.
 
-## Third-Party Security Audits
-We regularly engage with third-party security firms to conduct comprehensive audits of our systems and applications. These audits help us identify and address potential vulnerabilities, ensuring the highest level of security for our users.
+## What happens next
+
+We confirm whether we can reproduce the problem, fix it, release the fix and, if you want, credit you in the release notes. We do not run a bug bounty, but we are thankful for every report.
+
+## Please do not
+
+- Access, change or delete data that is not yours.
+- Run denial of service, spam or social engineering attacks.
+- Test against other people's accounts or servers.
+
+## Scope
+
+This policy covers every project in the FlibatsUniverse organization and the services we run, including flibat.com. Problems in software we build on, such as Discord, Equicord or Clerk, are best reported to their own maintainers.
+
+## Secrets
+
+Keep keys, tokens and `.env` files out of commits, logs and issues. If one leaks, tell us right away so we can replace it.
+
+The full policy for flibat.com is on [flibat.com/legal/security](https://www.flibat.com/legal/security).

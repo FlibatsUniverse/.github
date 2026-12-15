@@ -1,90 +1,64 @@
-# Contributing to Flibat's Universe
-Thank you for your interest in contributing! Flibat's Universe welcomes all forms of contribution: code, documentation, translations, issue reports, ideas, and more.
+# Contributing
 
-> [!NOTE]  
-> Unless a repository provides its own CONTRIBUTING.md, this file serves as the contribution guide for all Flibat's Universe projects.
+Thank you for helping out. We welcome code, documentation, translations, bug reports and ideas.
 
----
+> [!NOTE]
+> A repository with its own `CONTRIBUTING.md` follows that file. This one is the default for everything else.
 
-## Code of Conduct
-Everyone must follow our Code of Conduct. Be respectful and help keep our community safe and welcoming for everyone.
+## Before you start
 
----
+- Ask questions and get help on the [Discord server](https://www.flibat.com/discord). GitHub issues are for development, not support.
+- Search the existing issues and pull requests first.
+- Looking for somewhere to start? Browse the open issues on any repository, or ask on Discord.
+- Planning a big change? Open an issue or ask on Discord first, so nobody spends time on something we cannot merge.
+- Read the repository's own README and `.rules` file, if it has one. They cover how to run and check the project.
+- Be kind. Our [Code of Conduct](https://github.com/FlibatsUniverse/.github/blob/main/CODE_OF_CONDUCT.md) applies everywhere.
 
-## Security & Code Use
-- **No code or assets from Flibat's Universe repositories may be shared or published elsewhere. Treat all code as proprietary unless a project is explicitly open-source.**
-- **Environment variables:** Must always be kept in local `.env` files and never leaked publicly.
+## Reporting bugs and suggesting features
 
----
+Open an issue and fill in the form. Give a clear title, the steps to reproduce the problem and what you expected to happen. Suggest features by explaining the problem you want solved.
 
-## How to Contribute
+Report security problems privately, as described in the [security policy](https://github.com/FlibatsUniverse/.github/blob/main/SECURITY.md).
 
-### Bug Reports
-- Please search existing issues before creating a new one.
-- If it's a new issue, use a clear, descriptive title and provide all relevant information.
-- Report security vulnerabilities privately by emailing [security@flibat.com](mailto:security@flibat.com).
+## Pull requests
 
-### Feature Requests
-- Open an issue with your enhancement idea and explain why it would be helpful.
+1. Fork the repository and create a branch from the branch the project asks for. This is usually `main`.
+2. Keep the change small and focused on one thing.
+3. Add or update tests and documentation where they apply.
+4. Run the project's checks and make sure they pass.
+5. Open the pull request and fill in the template.
 
-### Pull Requests
-1. **Fork the repository and create a branch from `main`.**
-2. Add and update tests if appropriate.
-3. Update documentation for any user-facing or API changes.
-4. Ensure all tests and linters pass.
-5. Submit your pull request!
+Never force-push `main`.
 
----
+## Conventional Commits
 
-## Local Development Quickstart
-Most projects use one or more of the following, in this order of preference:
+Use [Conventional Commits](https://www.conventionalcommits.org) for commits and pull request titles:
 
-### Using bun (preferred)
-```sh
-bun install
-bun run dev
+```text
+feat(projects): add a filter for archived projects
+fix(nav): keep the menu on one line on small phones
+docs(readme): describe the content folders
+ci(deps): pin action versions
 ```
 
-### Using pnpm
-```sh
-pnpm install
-pnpm dev
-```
+The format is `type(optional-scope): description`. Types include feat, fix, docs, style, refactor, perf, test, build, ci, chore and revert. Use `!` or a `BREAKING CHANGE:` footer for breaking changes.
 
-### Using yarn
-```sh
-yarn install
-yarn run dev
-```
+## Code
 
-Check the repository’s own README or docs for precise commands.
+- Use TypeScript unless the project uses another language, and avoid `any` and unused imports.
+- Follow the repository's linter and formatter settings.
+- We prefer [Bun](https://bun.sh). Check the project's README for its exact commands.
+- Keep environment variables in a local `.env` file and never commit them.
+- Do not add telemetry, trackers or analytics.
 
----
+## Translating
 
-## Styleguides
+Help more people use our projects by translating them on [Crowdin](https://crowdin.com/profile/ItzFlibat).
 
-### Commit Messages
-- Use past tense in the summary line
-- Begin the summary with a capitalized verb
-- Do not include punctuation at the end of the summary
-- Keep the summary line at 72 characters or fewer
-- Reference related issues or PRs in the description if applicable
-- (Optional) Add a description with bullet points below the summary for context
+## Licensing
 
-**Example:**
-```
-Added confessions module
-- Added the /confess command and response logic
-- Updated moderation permissions
-- Refactored DM handling
-```
+By contributing, you agree that your changes are licensed under the same license as the project you are contributing to. Code in a proprietary repository stays private, so do not share or publish it elsewhere.
 
-### TypeScript
-- Use TypeScript for all code unless specified otherwise.
-- Avoid `any` types and unused imports.
-- Adhere to the repository’s linting/prettier rules.
+## AI assistance
 
----
-
-Thank you for helping build Flibat's Universe!
-We appreciate your contributions! If you have any questions, feel free to reach out to the maintainers.
+Tell us which tool you used and how much of the change it wrote. You own everything you submit, so review it, understand it and check that it works before you open the pull request. Keep issues and pull request descriptions short and relevant.

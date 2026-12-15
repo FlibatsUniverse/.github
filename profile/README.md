@@ -1,49 +1,47 @@
 <p align="center">
-  <img src="../assets/org-banner.webp" alt="Organization Banner" />
-</p>
-<h1 align="center" style="margin-bottom:0.5em;">Flibat's Universe</h1>
-<p align="center">
-  Flibat's Universe is built by the community, for the community.<br>
-  We believe in the power of open-source collaboration, transparency, and privacy.<br>
-  Our repositories are made by people like you!
+  <img src="../assets/org-banner.webp" alt="flibat.com: privacy-focused projects, open-source at heart, by the community, for the community." />
 </p>
 <p align="center">
-  <a href="https://github.com/flibatsuniverse">
-    <img src="https://img.shields.io/github/stars/flibatsuniverse?style=for-the-badge&logo=github" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/sponsors/flibatsuniverse">
-    <img src="https://img.shields.io/github/sponsors/flibatsuniverse?style=for-the-badge&logo=githubsponsors&logoColor=ff69b4" alt="GitHub Sponsors" />
+  <a href="https://www.flibat.com">
+    <img src="../assets/button-website.webp" height="28" alt="Website" />
   </a>
   <a href="https://www.flibat.com/discord">
-    <img src="https://img.shields.io/badge/Discord-Join%20Our%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+    <img src="../assets/button-discord.webp" height="28" alt="Discord" />
   </a>
-  <a href="https://www.flibat.com/docs">
-    <img src="https://img.shields.io/badge/Docs-Available-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation" />
+  <a href="https://github.com/sponsors/flibatsuniverse">
+    <img src="../assets/button-sponsors.webp" height="28" alt="GitHub Sponsors" />
   </a>
   <a href="https://crowdin.com/profile/ItzFlibat">
-    <img src="https://img.shields.io/badge/Translate-Crowdin-2E3340?style=for-the-badge&logo=crowdin" alt="Crowdin Translation" />
+    <img src="../assets/button-translate.webp" height="28" alt="Crowdin Translation" />
   </a>
 </p>
-<hr>
-<h2 align="center">Documentation</h2>
+<p align="center">&nbsp;</p>
 <p align="center">
-  Comprehensive setup guides and product documentation are available on our
-  <a href="https://www.flibat.com/docs"><strong>official documentation site</strong></a>.
+  <img src="../assets/divider-news.webp" width="780" height="52" alt="Latest news" />
 </p>
-<hr>
-<h2 align="center">Translating</h2>
+<!-- news:start -->
 <p align="center">
-  Want to help make our projects even more accessible?<br>
-  Contribute translations via Crowdin:
-  <a href="https://crowdin.com/profile/ItzFlibat">https://crowdin.com/profile/ItzFlibat</a>
+  <a href="https://www.flibat.com/news/what-is-flibats-universe"><img src="../assets/news/what-is-flibats-universe.png" width="240" height="189" alt="What is Flibat's Universe?" /></a>
+  <a href="https://www.flibat.com/news/legal-update-december-2026"><img src="../assets/news/legal-update-december-2026.png" width="240" height="189" alt="Our updated Terms and Privacy Policy" /></a>
+  <a href="https://www.flibat.com/news/future-of-showhiddenchannels"><img src="../assets/news/future-of-showhiddenchannels.png" width="240" height="189" alt="The Future of ShowHiddenChannels on Allicord" /></a>
 </p>
-<hr>
-<h2 align="center">Contributing</h2>
+<!-- news:end -->
+<p align="center">&nbsp;</p>
 <p align="center">
-  We welcome contributions of all kinds!<br>
-  Check out our
-  <a href="../CONTRIBUTING.md"><strong>contributing guidelines</strong></a> for tips on getting started.
-  Pull requests, issues, and suggestions are always encouraged.
+  <img src="../assets/divider-involved.webp" width="780" height="52" alt="Get involved" />
 </p>
-<hr>
-<p align="center"><sub>Built with ❤️ by the Flibat's Universe Team</sub></p>
+<p align="center">
+  Pull requests, issues and ideas are always welcome.
+</p>
+<p align="center">&nbsp;</p>
+<p align="center">
+  <a href="https://www.flibat.com/projects">
+    <img src="../assets/button-projects.webp" height="28" alt="Browse our projects" />
+  </a>
+  <a href="https://github.com/search?q=org%3AFlibatsUniverse+is%3Aissue+is%3Aopen&type=issues">
+    <img src="../assets/button-issues.webp" height="28" alt="Browse open issues" />
+  </a>
+  <a href="../CONTRIBUTING.md">
+    <img src="../assets/button-guide.webp" height="28" alt="Read the contributing guidelines" />
+  </a>
+</p>

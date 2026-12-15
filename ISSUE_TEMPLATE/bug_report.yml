@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug.
+labels: [bug]
+title: '[Bug] <title>'
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues are for development, not support!
+
+        If you have a question or need help, head to our [Discord server](https://www.flibat.com/discord) instead. Never paste keys, tokens or other secrets into an issue.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Which project and version?
+      placeholder: Allicord 1.2.3
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: What happens?
+      description: What does it do wrong?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: What is the expected behavior?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-take
+    attributes:
+      label: How do you reproduce it?
+      description: The steps you took, plus your device, system and any error shown.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agreement-check
+    attributes:
+      label: Request Agreement
+      options:
+        - label: I've searched existing issues and this hasn't been reported before
+          required: true
+        - label: This is not a support request
+          required: true
+        - label: I removed every key and secret from this report
+          required: true
