@@ -27,7 +27,7 @@ const tag = (item, name) => decode(item.match(new RegExp(`<${name}[^>]*?>([^]*?)
 /** One post drawn like a card on flibat.com/news: cover, then tag and date, then title. */
 const page = ({ cover, tag, date, title }) => `<!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:Inter;src:url("${FONT}");font-weight:100 900}
-html,body{margin:0;width:420px;height:330px;background:transparent;font-family:Inter,sans-serif;overflow:hidden}
+html,body{margin:0;width:420px;height:316px;background:transparent;font-family:Inter,sans-serif;overflow:hidden}
 .cover{width:418px;height:219px;border:1px solid #1d1d2a;border-radius:14px;background:#101018 url("${cover}") center/cover}
 .meta{display:flex;gap:12px;align-items:center;margin-top:16px;color:#a1a1b4;font-size:13px}
 .tag{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
@@ -72,14 +72,14 @@ for (const post of posts) {
 			'--hide-scrollbars',
 			'--default-background-color=00000000',
 			'--force-device-scale-factor=2',
-			'--window-size=420,330',
+			'--window-size=420,316',
 			`--screenshot=${CARDS}/${file}`,
 			pathToFileURL(html).href,
 		],
 		{ stdio: 'ignore' },
 	);
 	rmSync(html);
-	images.push(`<a href="${post.link}"><img src="../assets/news/${file}" width="240" height="189" alt="${escape(post.title)}" /></a>`);
+	images.push(`<a href="${post.link}"><img src="../assets/news/${file}" width="240" height="181" alt="${escape(post.title)}" /></a>`);
 }
 
 for (const old of readdirSync(CARDS)) if (!keep.has(old)) rmSync(`${CARDS}/${old}`);

@@ -15,25 +15,22 @@
     <img src="../assets/button-translate.webp" height="28" alt="Crowdin Translation" />
   </a>
 </p>
-<p align="center">&nbsp;</p>
 <p align="center">
   <img src="../assets/divider-news.webp" width="780" height="52" alt="Latest news" />
 </p>
 <!-- news:start -->
 <p align="center">
-  <a href="https://www.flibat.com/news/what-is-flibats-universe"><img src="../assets/news/what-is-flibats-universe.png" width="240" height="189" alt="What is Flibat's Universe?" /></a>
-  <a href="https://www.flibat.com/news/legal-update-december-2026"><img src="../assets/news/legal-update-december-2026.png" width="240" height="189" alt="Our updated Terms and Privacy Policy" /></a>
-  <a href="https://www.flibat.com/news/future-of-showhiddenchannels"><img src="../assets/news/future-of-showhiddenchannels.png" width="240" height="189" alt="The Future of ShowHiddenChannels on Allicord" /></a>
+  <a href="https://www.flibat.com/news/what-is-flibats-universe"><img src="../assets/news/what-is-flibats-universe.png" width="240" height="181" alt="What is Flibat's Universe?" /></a>
+  <a href="https://www.flibat.com/news/legal-update-december-2026"><img src="../assets/news/legal-update-december-2026.png" width="240" height="181" alt="Our updated Terms and Privacy Policy" /></a>
+  <a href="https://www.flibat.com/news/future-of-showhiddenchannels"><img src="../assets/news/future-of-showhiddenchannels.png" width="240" height="181" alt="The Future of ShowHiddenChannels on Allicord" /></a>
 </p>
 <!-- news:end -->
-<p align="center">&nbsp;</p>
 <p align="center">
   <img src="../assets/divider-involved.webp" width="780" height="52" alt="Get involved" />
 </p>
 <p align="center">
   Pull requests, issues and ideas are always welcome.
 </p>
-<p align="center">&nbsp;</p>
 <p align="center">
   <a href="https://www.flibat.com/projects">
     <img src="../assets/button-projects.webp" height="28" alt="Browse our projects" />
